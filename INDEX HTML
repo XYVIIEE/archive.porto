@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XYVIIEE ARCHIVE // PERSONAL PORTOFOLIO</title>
+    <style>
+        /* --- ULTIMATE INAZUMA MAX ORNAMENT VIBES --- */
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: #09090b;
+            /* Latar belakang Grid Electro Listrik */
+            background-image: 
+                linear-gradient(rgba(139, 92, 246, 0.1) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(139, 92, 246, 0.1) 1px, transparent 1px),
+                radial-gradient(circle at 50% 0%, #3b0764 0%, transparent 60%);
+            background-size: 40px 40px, 40px 40px, 100% 100%;
+            background-attachment: fixed; 
+            color: #e2e8f0;
+            overflow-x: hidden;
+            padding: 0 6%;
+            position: relative;
+        }
+
+        /* WATERMARK KANJI PETIR RAKSASA */
+        body::after {
+            content: "雷";
+            position: fixed;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 60vw;
+            color: rgba(168, 85, 247, 0.03);
+            font-weight: 900;
+            z-index: -1;
+            pointer-events: none;
+            text-shadow: 0 0 50px rgba(168, 85, 247, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 0;
+            border-bottom: 3px solid rgba(168, 85, 247, 0.5);
+            position: relative;
+            box-shadow: 0 10px 20px rgba(139, 92, 246, 0.2);
+        }
+
+        /* Ornamen Wajik di bawah Navigasi */
+        nav::after {
+            content: "❖";
+            position: absolute;
+            bottom: -15px; left: 50%; transform: translateX(-50%);
+            color: #d8b4fe;
+            font-size: 1.5rem;
+            background: #09090b;
+            padding: 0 10px;
+            text-shadow: 0 0 15px #a855f7;
+        }
+
+        .logo {
+            font-weight: 900;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #ffffff;
+            text-shadow: 0 0 10px #a855f7;
+        }
+
+        .logo span {
+            color: #d8b4fe;
+            font-weight: 400;
+        }
+
+        .profile-section {
+            padding: 80px 0 60px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* --- ORNAMEN GARIS PEMBATAS SUPER RAME --- */
+        .genshin-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            margin: 50px 0;
+            color: #d8b4fe;
+            font-size: 1.8rem;
+            letter-spacing: 15px;
+            text-shadow: 0 0 15px #a855f7;
+        }
+
+        .genshin-divider::before, .genshin-divider::after {
+            content: '';
+            width: 30%;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #a855f7, transparent);
+            box-shadow: 0 0 10px #a855f7;
+            margin: 0 20px;
+        }
+
+        /* --- STRUKTUR PIRAMIDA --- */
+        .pyramid-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            margin-bottom: 40px;
+        }
+
+        .pyramid-top {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        /* ANIMASI DENYUT CAHAYA PROFIL */
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 20px rgba(168, 85, 247, 0.4), inset 0 0 20px rgba(168, 85, 247, 0.4); }
+            50% { box-shadow: 0 0 50px rgba(216, 180, 254, 0.8), inset 0 0 30px rgba(216, 180, 254, 0.8); }
+            100% { box-shadow: 0 0 20px rgba(168, 85, 247, 0.4), inset 0 0 20px rgba(168, 85, 247, 0.4); }
+        }
+
+        .profile-frame {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 20px;
+            border: 5px solid #d8b4fe;
+            padding: 8px;
+            background: #18181b; 
+            animation: pulseGlow 3s infinite alternate;
+            position: relative;
+        }
+
+        .profile-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid rgba(139, 92, 246, 0.5);
+        }
+
+        .genshin-star {
+            color: #ffffff; 
+            font-size: 3.5rem; 
+            margin-top: -35px; 
+            margin-bottom: 10px; 
+            text-shadow: 0 0 30px #d8b4fe, 0 0 15px #a855f7;
+            animation: pulseGlow 2s infinite alternate;
+        }
+
+        .pyramid-top h1 {
+            font-size: clamp(3rem, 7vw, 5rem);
+            font-weight: 900;
+            line-height: 1;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #ffffff;
+            margin-bottom: 30px;
+            text-shadow: 0 5px 20px rgba(168, 85, 247, 0.8);
+        }
+
+        .pyramid-top h1 span {
+            color: transparent;
+            -webkit-text-stroke: 2px #d8b4fe;
+            text-shadow: none;
+        }
+
+        .pyramid-base {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            width: 100%;
+            max-width: 950px;
+        }
+
+        /* --- KOTAK INFO FULL ORNAMEN --- */
+        .info-card {
+            background: linear-gradient(135deg, rgba(30, 20, 50, 0.9), rgba(15, 10, 25, 0.9)); 
+            border: 2px solid #a855f7;
+            padding: 35px 30px;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.3), inset 0 0 20px rgba(139, 92, 246, 0.2);
+            position: relative;
+            transition: 0.4s;
+            clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px);
+        }
+
+        /* Ornamen Sudut Ekstra Tebal */
+        .info-card::before {
+            content: '✧';
+            position: absolute;
+            top: 5px; left: 15px;
+            color: #d8b4fe;
+            font-size: 1.5rem;
+            text-shadow: 0 0 10px #d8b4fe;
+        }
+        .info-card::after {
+            content: '✧';
+            position: absolute;
+            bottom: 5px; right: 15px;
+            color: #d8b4fe;
+            font-size: 1.5rem;
+            text-shadow: 0 0 10px #d8b4fe;
+        }
+
+        .info-card:hover {
+            box-shadow: 0 0 50px rgba(168, 85, 247, 0.6), inset 0 0 30px rgba(168, 85, 247, 0.4);
+            transform: scale(1.03);
+            border-color: #d8b4fe;
+        }
+
+        .card-title {
+            font-weight: 900;
+            color: #ffffff;
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-bottom: 3px double #a855f7;
+            padding-bottom: 15px;
+            display: flex;
+            align-items: center;
+            text-shadow: 0 0 15px #a855f7;
+        }
+
+        .card-title::before {
+            content: "⚡";
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+
+        .info-card ul {
+            list-style: none;
+            text-align: left;
+        }
+
+        .info-card li {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+            color: #e2e8f0;
+            line-height: 1.5;
+            display: flex;
+            align-items: flex-start;
+            font-weight: 600;
+        }
+
+        .info-card li::before {
+            content: "❖"; 
+            color: #d8b4fe;
+            margin-right: 15px;
+            font-size: 1rem;
+            text-shadow: 0 0 10px #a855f7;
+        }
+
+        .bio-text {
+            font-size: 1.15rem;
+            color: #cbd5e1;
+            max-width: 800px;
+            line-height: 2;
+            font-weight: 400;
+            margin-top: 30px;
+            background: rgba(15, 10, 25, 0.7);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(139, 92, 246, 0.4);
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        /* --- MUSIC PLAYER MAX ORNAMENT --- */
+        .music-player {
+            margin-top: 40px;
+            background: linear-gradient(90deg, rgba(59, 7, 100, 0.8), rgba(88, 28, 135, 0.8));
+            padding: 15px 35px;
+            border-radius: 50px;
+            border: 2px solid #d8b4fe;
+            display: inline-block;
+            box-shadow: 0 0 30px rgba(168, 85, 247, 0.5);
+        }
+
+        .music-player p {
+            font-size: 0.85rem;
+            color: #ffffff;
+            margin-bottom: 12px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px #d8b4fe;
+        }
+
+        audio {
+            height: 40px;
+            border-radius: 20px;
+            outline: none;
+            filter: invert(100%) hue-rotate(180deg) brightness(1.5); 
+        }
+
+        /* --- GALLERY SECTION --- */
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+            text-shadow: 0 0 20px #a855f7;
+            margin-bottom: 50px;
+            text-align: center;
+            position: relative;
+        }
+
+        .section-title::before { content: '✧ ✦ ✧ '; color: #d8b4fe; margin-right: 20px; }
+        .section-title::after { content: ' ✧ ✦ ✧'; color: #d8b4fe; margin-left: 20px; }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        /* ORNAMEN FOTO CARD SUPER TEBAL */
+        .photo-card {
+            position: relative;
+            background: #18181b;
+            border: 3px solid #7e22ce;
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 3/4;
+            transition: 0.4s;
+            padding: 10px; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.8), inset 0 0 20px rgba(139, 92, 246, 0.3);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid rgba(216, 180, 254, 0.3);
+        }
+
+        .photo-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(168, 85, 247, 0.6);
+            border-color: #d8b4fe;
+        }
+
+        .photo-info {
+            position: absolute;
+            bottom: 10px; left: 10px;
+            width: calc(100% - 20px);
+            padding: 20px 15px;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.95) 40%);
+            font-size: 0.95rem;
+            color: #ffffff;
+            font-weight: 800;
+            border-bottom-left-radius: 8px;
+            border-bottom-right-radius: 8px;
+            text-align: center;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* --- BLOG SECTION SUPER RAME --- */
+        .blog-section {
+            background: linear-gradient(45deg, #1e1b4b, #3b0764);
+            border: 4px solid #a855f7;
+            padding: 60px;
+            text-align: center;
+            margin-bottom: 80px;
+            box-shadow: 0 0 50px rgba(139, 92, 246, 0.4), inset 0 0 30px rgba(0,0,0,0.8);
+            position: relative;
+            outline: 2px dashed #d8b4fe;
+            outline-offset: -15px;
+        }
+        
+        .blog-section h3 {
+            font-size: 2rem;
+            text-transform: uppercase;
+            font-weight: 900;
+            margin-bottom: 15px;
+            color: #ffffff;
+            letter-spacing: 2px;
+            text-shadow: 0 0 15px #d8b4fe;
+        }
+
+        .blog-section p {
+            color: #e2e8f0;
+            font-size: 1.1rem;
+            margin-bottom: 35px;
+            font-weight: 600;
+        }
+
+        .blog-button {
+            display: inline-block;
+            background: #7e22ce;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 18px 45px;
+            font-weight: 900;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: 2px solid #d8b4fe;
+            border-radius: 5px;
+            transition: 0.3s;
+            box-shadow: 0 0 20px rgba(216, 180, 254, 0.6);
+        }
+
+        .blog-button:hover {
+            background: #d8b4fe;
+            color: #3b0764;
+            transform: scale(1.1);
+            box-shadow: 0 0 40px #ffffff;
+        }
+
+        footer {
+            padding: 50px 0;
+            border-top: 3px double rgba(168, 85, 247, 0.5);
+            display: flex;
+            justify-content: space-between;
+            font-size: 1rem;
+            color: #94a3b8;
+            font-weight: 800;
+            letter-spacing: 1px;
+            background: #09090b;
+        }
+
+        @media (max-width: 768px) {
+            .pyramid-base { flex-direction: column; align-items: center; }
+            .section-title { font-size: 1.5rem; }
+            .section-title::before, .section-title::after { display: none; }
+            footer { flex-direction: column; gap: 15px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">_XYVIIEE <span>// ARCHIVE</span></div>
+        <div style="font-size: 1rem; color: #d8b4fe; font-weight: 900; letter-spacing: 2px;"> PORTFOLIO </div>
+    </nav>
+
+    <section class="profile-section">
+        
+        <div class="pyramid-container">
+            
+            <div class="pyramid-top">
+                <div class="profile-frame">
+                    <img src="profile.jpeg" onerror="this.style.display='none'">
+                </div>
+                <div class="genshin-star">✦</div>
+                <h1>FOTOGRAFER & <br><span>STORYTELLER.</span></h1>
+            </div>
+
+            <div class="pyramid-base">
+                
+                <div class="info-card">
+                    <div class="card-title">Combat Gear</div>
+                    <ul>
+                        <li>Sony A7 II (Mirrorless)</li>
+                        <li>Canon EOS 600D (DSLR)</li>
+                        <li>Lensa 18-55mm & 18-135mm</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-title">Milestones</div>
+                    <ul>
+                        <li>Juara 3 FLS2N Fotografi (Kab. Kediri)</li>
+                      
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <p class="bio-text">
+            Halo! Aku Alfian Setya Priyoga (biasa dipanggil Pyann / Xyviiee). Seorang pelajar dari SMAN 1 Kandangan yang berdomisili di Kediri. Aku mendalami skill fotografi dari ekstrakurikuler sekolah dan belajar secara otodidak lewat Instagram serta TikTok. Selain itu, aku juga kadang membuat cerpen saat gabut atau pas lagi nongkrong bareng temen.<br><br>
+            Selamat datang di web buatanku! Langsung aja mampir ke Instagram @_xyviiee, di sana aku post semua hasil jepretanku dari awal belajar kamera sampai sekarang. SALAM KENAL YA.... 
+        </p>
+
+        <div class="music-player">
+            <p>✦ Now Playing: Nod-Krai By AURORA ✦</p>
+            <audio controls>
+                <source src="Nod-Krai.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </section>
+
+    <!-- ORNAMEN PEMBATAS -->
+    <div class="genshin-divider">✦ ❖ ✦</div>
+
+    <h2 class="section-title">VISUAL CAPTURES</h2>
+    
+   <section class="gallery-grid">
+        <div class="photo-card"><img src="portofolio-1 .jpeg" onerror="this.onerror=null; this.src='portofolio-1.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-2 .jpeg" onerror="this.onerror=null; this.src='portofolio-2.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-3 .jpeg" onerror="this.onerror=null; this.src='portofolio-3.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-4 .jpeg" onerror="this.onerror=null; this.src='portofolio-4.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-5 .jpeg" onerror="this.onerror=null; this.src='portofolio-5.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-6 .jpeg" onerror="this.onerror=null; this.src='portofolio-6.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-7 .jpeg" onerror="this.onerror=null; this.src='portofolio-7.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-8 .jpeg" onerror="this.onerror=null; this.src='portofolio-8.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-9 .jpeg" onerror="this.onerror=null; this.src='portofolio-9.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-10 .jpeg" onerror="this.onerror=null; this.src='portofolio-10.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-11 .jpg" onerror="this.onerror=null; this.src='portofolio-11.jpeg';"></div>
+        <div class="photo-card"><img src="portofolio-12 .jpeg" onerror="this.onerror=null; this.src='portofolio-12.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-13 .jpeg" onerror="this.onerror=null; this.src='portofolio-13.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-14 .jpeg" onerror="this.onerror=null; this.src='portofolio-14.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-15 .jpeg" onerror="this.onerror=null; this.src='portofolio-15.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-16 .jpeg" onerror="this.onerror=null; this.src='portofolio-16.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-17 .jpeg" onerror="this.onerror=null; this.src='portofolio-17.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-18 .jpeg" onerror="this.onerror=null; this.src='portofolio-18.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-19 .jpeg" onerror="this.onerror=null; this.src='portofolio-19.jpg';"></div>
+        <div class="photo-card"><img src="portofolio-20 .jpeg" onerror="this.onerror=null; this.src='portofolio-20.jpg';"></div>
+    </section>
+
+    <!-- ORNAMEN PEMBATAS -->
+    <div class="genshin-divider">✦ ❖ ✦</div>
+    
+    <section class="blog-section">
+        <h3>LITERARY ARCHIVE </h3>
+        <p>Kumpulan Cerpen, Puisi, dan Novel Buatanku</p>
+        <a href="https://cerpengabutpiaaan.blogspot.com" target="_blank" class="blog-button">BUKA WEBLOG ➔</a>
+    </section>
+
+    <footer>
+        <div>&copy; 2026 XYVIIEE. ALL RIGHTS RESERVED.</div>
+        <div> Vol.06.01.3050</div>
+    </footer>
+
+    <!-- SCRIPT KEAMANAN -->
+    <script>
+        document.addEventListener('contextmenu', event => event.preventDefault());
+        document.addEventListener('dragstart', event => event.preventDefault());
+        document.onkeydown = function(e) {
+            if (e.keyCode == 123) { return false; }
+            if (e.ctrlKey && e.shiftKey && e.keyCode == 73) { return false; }
+            if (e.ctrlKey && e.shiftKey && e.keyCode == 74) { return false; }
+            if (e.ctrlKey && e.keyCode == 85) { return false; }
+        }
+    </script>
+
+</body>
+</html>
