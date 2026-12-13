@@ -14,36 +14,32 @@
             box-sizing: border-box;
             font-family: 'Plus Jakarta Sans', sans-serif;
         }
-
-        body {
-            background-color: #09090b;
-            /* Latar belakang Grid Electro Listrik */
-            background-image: 
-                linear-gradient(rgba(139, 92, 246, 0.1) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(139, 92, 246, 0.1) 1px, transparent 1px),
-                radial-gradient(circle at 50% 0%, #3b0764 0%, transparent 60%);
-            background-size: 40px 40px, 40px 40px, 100% 100%;
-            background-attachment: fixed; 
-            color: #e2e8f0;
-            overflow-x: hidden;
-            padding: 0 6%;
-            position: relative;
+body {
+    background:
+        radial-gradient(circle at 50% -10%, rgba(168, 85, 247, 0.22), transparent 35%),
+        radial-gradient(circle at 10% 80%, rgba(59, 7, 100, 0.20), transparent 30%),
+        linear-gradient(135deg, #08070b, #17101f 50%, #08070b);
+    background-attachment: fixed;
+    color: #eee8f5;
+    overflow-x: hidden;
+    padding: 0 6%;
+    position: relative;
+}
         }
 
         /* WATERMARK KANJI PETIR RAKSASA */
-        body::after {
-            content: "雷";
-            position: fixed;
-            top: 50%; left: 50%;
-            transform: translate(-50%, -50%);
-            font-size: 60vw;
-            color: rgba(168, 85, 247, 0.03);
-            font-weight: 900;
-            z-index: -1;
-            pointer-events: none;
-            text-shadow: 0 0 50px rgba(168, 85, 247, 0.1);
-        }
-
+       body::after {
+    content: "雷";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 60vw;
+    color: rgba(185, 154, 223, 0.025);
+    font-weight: 900;
+    z-index: -1;
+    pointer-events: none;
+}
         nav {
             display: flex;
             justify-content: space-between;
@@ -313,20 +309,20 @@
         }
 
         /* --- GALLERY SECTION --- */
-        .section-title {
-            font-size: 2.5rem;
-            font-weight: 900;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            color: #ffffff;
-            text-shadow: 0 0 20px #a855f7;
-            margin-bottom: 50px;
-            text-align: center;
-            position: relative;
-        }
+     .section-title {
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #eee8f5;
+    text-shadow: 0 0 12px rgba(185, 154, 223, 0.25);
+    margin-bottom: 50px;
+    text-align: center;
+    position: relative;
+}
 
         .section-title::before { content: '✧ ✦ ✧ '; color: #d8b4fe; margin-right: 20px; }
         .section-title::after { content: ' ✧ ✦ ✧'; color: #d8b4fe; margin-left: 20px; }
@@ -339,18 +335,17 @@
         }
 
         /* ORNAMEN FOTO CARD SUPER TEBAL */
-        .photo-card {
-            position: relative;
-            background: #18181b;
-            border: 3px solid #7e22ce;
-            border-radius: 12px;
-            overflow: hidden;
-            aspect-ratio: 3/4;
-            transition: 0.4s;
-            padding: 10px; 
-            box-shadow: 0 10px 20px rgba(0,0,0,0.8), inset 0 0 20px rgba(139, 92, 246, 0.3);
-        }
-
+       .photo-card {
+    position: relative;
+    background: #151119;
+    border: 1px solid rgba(185, 154, 223, 0.35);
+    border-radius: 4px;
+    overflow: hidden;
+    aspect-ratio: 3/4;
+    transition: 0.35s ease;
+    padding: 8px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+}
         .photo-card img {
             width: 100%;
             height: 100%;
@@ -360,9 +355,10 @@
         }
 
         .photo-card:hover {
-            transform: translateY(-10px) scale(1.02);
-            box-shadow: 0 20px 40px rgba(168, 85, 247, 0.6);
-            border-color: #d8b4fe;
+    transform: translateY(-6px);
+    box-shadow: 0 0 25px rgba(185, 154, 223, 0.25);
+    border-color: #b99adf;
+}
         }
 
         .photo-info {
@@ -469,14 +465,14 @@
                 <div class="profile-frame">
                     <img src="PRofile .jpeg" alt="Foto profil XYVIIEE">
                 </div>
-                <div class="genshin-star">✦</div>
+               
                 <h1>FOTOGRAFER & <br><span>STORYTELLER.</span></h1>
             </div>
 
             <div class="pyramid-base">
                 
                 <div class="info-card">
-                    <div class="card-title">Combat Gear</div>
+                    <div class="card-title">Gear</div>
                     <ul>
                         <li>Sony A7 II (Mirrorless)</li>
                         <li>Canon EOS 600D (DSLR)</li>
@@ -502,7 +498,7 @@
         </p>
 
         <div class="music-player">
-            <p>✦ Now Playing: Nod-Krai By AURORA ✦</p>
+            <p> Playing: Nod-Krai By AURORA </p>
             <audio controls>
                 <source src="Nod-Krai.mp3" type="audio/mpeg">
             </audio>
@@ -510,7 +506,6 @@
     </section>
 
     <!-- ORNAMEN PEMBATAS -->
-    <div class="genshin-divider">✦ ❖ ✦</div>
 
     <h2 class="section-title">VISUAL CAPTURES</h2>
     
@@ -524,7 +519,7 @@
         <div class="photo-card"><img src="7 .jpg" alt="Karya fotografi 7"></div>
         <div class="photo-card"><img src="8 .jpg" alt="Karya fotografi 8"></div>
         <div class="photo-card"><img src="9 .jpg" alt="Karya fotografi 9"></div>
-        <div class="photo-card"><img src="177842887934.jpg" alt="Karya fotografi 10"></div>
+        <div class="photo-card"><img src="1778428879334.jpg" alt="Karya fotografi 10"></div>
         <div class="photo-card"><img src="DSC01251.JPG" alt="Karya fotografi 11"></div>
         <div class="photo-card"><img src="DSC01359.JPG" alt="Karya fotografi 12"></div>
         <div class="photo-card"><img src="DSC01368.JPG" alt="Karya fotografi 13"></div>
@@ -550,7 +545,7 @@
     </section>
 
     <!-- ORNAMEN PEMBATAS -->
-    <div class="genshin-divider">✦ ❖ ✦</div>
+  
     
     <section class="blog-section">
         <h3>LITERARY ARCHIVE </h3>
