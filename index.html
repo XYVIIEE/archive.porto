@@ -25,7 +25,6 @@ body {
     padding: 0 6%;
     position: relative;
 }
-        }
 
         /* WATERMARK KANJI PETIR RAKSASA */
        body::after {
@@ -359,7 +358,6 @@ body {
     box-shadow: 0 0 25px rgba(185, 154, 223, 0.25);
     border-color: #b99adf;
 }
-        }
 
         .photo-info {
             position: absolute;
@@ -447,6 +445,165 @@ body {
             .section-title { font-size: 1.5rem; }
             .section-title::before, .section-title::after { display: none; }
             footer { flex-direction: column; gap: 15px; text-align: center; }
+        }
+
+
+        /* --- CLEAN INAZUMA ARCHIVE: PROFESSIONAL OVERRIDES --- */
+        body {
+            background:
+                radial-gradient(circle at 50% -15%, rgba(126, 87, 166, 0.16), transparent 34%),
+                linear-gradient(135deg, #08070b 0%, #120d18 52%, #08070b 100%);
+            color: #e9e3ef;
+        }
+
+        body::after {
+            color: rgba(185, 154, 223, 0.014);
+            text-shadow: none;
+        }
+
+        nav {
+            border-bottom: 1px solid rgba(185, 154, 223, 0.42);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        nav::after {
+            content: "雷";
+            bottom: -10px;
+            font-size: 0.7rem;
+            color: #b99adf;
+            background: #0d0a10;
+            padding: 2px 8px;
+            text-shadow: none;
+        }
+
+        .logo,
+        .music-player p,
+        .blog-section h3 {
+            text-shadow: none;
+        }
+
+        .profile-frame {
+            border-width: 3px;
+            animation: none;
+            box-shadow: 0 0 22px rgba(185, 154, 223, 0.28);
+        }
+
+        .pyramid-top h1 {
+            text-shadow: 0 4px 18px rgba(168, 85, 247, 0.28);
+        }
+
+        .pyramid-top h1 span {
+            -webkit-text-stroke: 1px #b99adf;
+        }
+
+        .info-card {
+            background: rgba(20, 15, 26, 0.88);
+            border: 1px solid rgba(185, 154, 223, 0.4);
+            border-radius: 4px;
+            clip-path: none;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+        }
+
+        .info-card::before,
+        .info-card::after {
+            display: none;
+        }
+
+        .info-card:hover {
+            box-shadow: 0 14px 32px rgba(185, 154, 223, 0.18);
+            transform: translateY(-4px);
+            border-color: #b99adf;
+        }
+
+        .card-title {
+            border-bottom: 1px solid rgba(185, 154, 223, 0.45);
+            text-shadow: none;
+        }
+
+        .card-title::before {
+            content: "";
+            margin-right: 0;
+        }
+
+        .info-card li::before {
+            content: "—";
+            color: #b99adf;
+            margin-right: 12px;
+            text-shadow: none;
+        }
+
+        .bio-text {
+            background: rgba(15, 11, 20, 0.74);
+            border: 1px solid rgba(185, 154, 223, 0.28);
+            border-radius: 6px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+        }
+
+        .music-player {
+            background: rgba(34, 21, 43, 0.84);
+            border: 1px solid rgba(185, 154, 223, 0.5);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .section-title {
+            text-shadow: 0 0 12px rgba(185, 154, 223, 0.2);
+        }
+
+        .section-title::before,
+        .section-title::after {
+            content: "";
+            width: 38px;
+            height: 1px;
+            background: rgba(185, 154, 223, 0.5);
+            margin: 0 18px;
+        }
+
+        .gallery-grid {
+            gap: 28px;
+        }
+
+        .photo-card {
+            background: #151119;
+            border: 1px solid rgba(185, 154, 223, 0.3);
+            border-radius: 4px;
+            padding: 6px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.42);
+        }
+
+        .photo-card img {
+            border-radius: 2px;
+            border: 0;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-6px);
+            border-color: #b99adf;
+            box-shadow: 0 12px 28px rgba(185, 154, 223, 0.22);
+        }
+
+        .blog-section {
+            background: rgba(25, 17, 32, 0.8);
+            border: 1px solid rgba(185, 154, 223, 0.45);
+            border-radius: 4px;
+            box-shadow: 0 16px 35px rgba(0, 0, 0, 0.35);
+            outline: none;
+        }
+
+        .blog-button {
+            background: #6d4b87;
+            border: 1px solid #c6a9dc;
+            box-shadow: none;
+        }
+
+        .blog-button:hover {
+            background: #b99adf;
+            color: #17101f;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(185, 154, 223, 0.25);
+        }
+
+        footer {
+            border-top: 1px solid rgba(168, 85, 247, 0.35);
         }
     </style>
 </head>
