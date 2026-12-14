@@ -605,6 +605,53 @@ body {
         footer {
             border-top: 1px solid rgba(168, 85, 247, 0.35);
         }
+
+
+        /* --- RESPONSIVE PHOTO GALLERY --- */
+        /* Portrait and landscape photos keep their original proportions. */
+        .gallery-grid {
+            column-count: 3;
+            column-gap: 28px;
+            display: block;
+            margin-bottom: 60px;
+        }
+
+        .photo-card {
+            display: inline-block;
+            width: 100%;
+            height: auto;
+            margin: 0 0 28px;
+            padding: 6px;
+            break-inside: avoid;
+            -webkit-column-break-inside: avoid;
+            page-break-inside: avoid;
+            aspect-ratio: auto;
+        }
+
+        .photo-card img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 2px;
+            border: 0;
+        }
+
+        @media (max-width: 900px) {
+            .gallery-grid {
+                column-count: 2;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .gallery-grid {
+                column-count: 1;
+            }
+
+            .photo-card {
+                margin-bottom: 20px;
+            }
+        }
     </style>
 </head>
 <body>
